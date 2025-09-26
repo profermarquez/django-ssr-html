@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<ul>
+{% for p in pokemons %}
+    <li class="pokemon-item"
+        hx-get="{% url 'pokemon_detail' p.pk %}"
+        hx-target="#detail"
+        hx-swap="innerHTML">
+        #{{ p.number }} - {{ p.name }}
+    </li>
+{% endfor %}
+</ul>
+
+<div id="detail">
+    <!-- Aquí se cargará el detalle al hacer clic -->
+</div>
+{% endblock %}

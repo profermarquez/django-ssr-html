@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokédex Clásica</title>
+    <script src="https://unpkg.com/htmx.org@1.9.6"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .pokemon-item { cursor: pointer; padding: 8px; border-bottom: 1px solid #ccc; }
+        .pokemon-item:hover { background-color: #f0f0f0; }
+        #detail { margin-top: 20px; padding: 15px; background: #f9f9f9; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>📚 Pokédex Clásica</h1>
+    {% block content %}{% endblock %}
+</body>
+</html>
